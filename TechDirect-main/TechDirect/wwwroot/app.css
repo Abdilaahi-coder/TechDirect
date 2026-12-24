@@ -152,3 +152,33 @@ h1:focus {
         width: 100%;
     }
 }
+
+/* Storefront */
+.td-hero {
+    background: radial-gradient(circle at 92% 115%, #45dbc4 0 16%, transparent 16.2%),
+        radial-gradient(circle at 92% 115%, #226b82 0 30%, transparent 30.2%), #10263f;
+    padding: clamp(2rem, 6vw, 5rem);
+    border-radius: 1.4rem;
+    margin-bottom: 2.5rem;
+    color: white;
+}
+.td-hero h1 {
+    color: white;
+    font: 750 clamp(2rem, 5vw, 4rem)/1.05 system-ui;
+    letter-spacing: -.045em;
+    max-width: 13ch;
+    margin: 1rem 0 1.6rem;
+}
+.td-hero small { letter-spacing: .18em; font-weight: 700; color: #94f6e2; }
+.td-hero a { background: #96f5de; color: #10263f; padding: .8rem 1.3rem; font-weight: 700; }
+.td-hero a:hover { background: white; color: #10263f; }
+.td-shop .card { border: 1px solid #dfe6ed; border-radius: 1rem; overflow: hidden; }
+.td-shop .card-img-top { padding: 1rem; object-fit: contain; }
+.td-shop .card-title { font-size: 1rem; font-weight: 650; overflow-wrap: anywhere; }
+.td-shop .btn-primary { background: #124b65; border-color: #124b65; min-height: 44px; }
+.td-shop .btn-primary:hover { background: #10263f; }
+.td-shop a:focus-visible, .td-shop button:focus-visible { outline: 3px solid #dd7611; outline-offset: 3px; }
+@media (max-width: 640px) {
+    .td-hero { background: linear-gradient(115deg, #10263f 55%, #226b82); }
+    .td-shop .card-body { padding: .75rem; }
+}
