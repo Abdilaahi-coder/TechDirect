@@ -1,4 +1,4 @@
-﻿@inherits LayoutComponentBase
+@inherits LayoutComponentBase
 @using Microsoft.AspNetCore.Components.Authorization
 @using Microsoft.AspNetCore.Components.Routing
 
@@ -86,9 +86,9 @@
 
     <footer class="bg-dark text-light py-3 mt-auto">
         <div class="container text-center">
-            © 2025 TechDirect •
-            <a href="#" class="text-decoration-none text-light">Privacy</a> •
-            <a href="#" class="text-decoration-none text-light">Terms</a>
+            © @DateTime.Now.Year TechDirect ·
+            <a href="/catalogue" class="text-light">Browse</a> ·
+            <a href="/cart" class="text-light">Cart</a>
         </div>
     </footer>
 </div>
